@@ -1,0 +1,96 @@
+
+.drag-region {
+  -webkit-app-region: drag;
+  height: 30px;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: transparent; /* or semi-transparent if you want it visible */
+  z-index: 9999;
+}
+
+.content {
+    background: #000;
+    border-radius: 40px;
+    padding: 30px 20px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+    width: 320px;
+}
+
+.screen {
+    background: #222;
+    color: #fff;
+    font-size: 2.5rem;
+    border-radius: 20px;
+    margin-bottom: 18px;
+    padding: 18px 16px;
+    text-align: right;
+    min-height: 48px;
+    letter-spacing: 2px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    width: 60px;
+    height: 60px;
+    font-size: 2rem;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    user-select: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    transition: filter 0.1s;
+}
+
+button:active {
+    filter: brightness(0.85);
+}
+
+.number, .dot {
+    background: #333;
+    color: #fff;
+}
+
+.operator {
+    background: #ff9500;
+    color: #fff;
+}
+
+.equal {
+    background: #ff9500;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 50%;
+}
+
+.clear {
+    background: #a5a5a5;
+    color: #000;
+    font-weight: bold;
+}
+
+.zero {
+    grid-column: span 2;
+    width: 132px;
+    border-radius: 30px;
+    justify-content: flex-start;
+    padding-left: 24px;
+}
+
+.plus, .percentage {
+    background: #a5a5a5;
+    color: #000;
+    font-weight: bold;
+}
+

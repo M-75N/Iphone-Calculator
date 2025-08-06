@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <div class="drag-region">
+    <title>My Calculator</title>
+    <link rel="stylesheet" type="text/css" href="estilos.css">
+  
+</head>
+<body>
+    <div class="content">
+        <div class="screen" id="screen">0</div>
+        <div class="buttons">
+            <button  class="clear" onclick="clearScreen()">C</button>
+            <button  class="plus" onclick="toggleSign()">+/-</button>
+            <button  class="percentage" onclick="percentage()">%</button>
+            <button  class="operator" onclick="setOperator('/')">/</button>
+
+            <button  class="number" onclick="display(7)">7</button>
+            <button  class="number" onclick="display(8)">8</button>
+            <button  class="number" onclick="display(9)">9</button>
+            <button  class="operator" onclick="setOperator('*')">x</button>
+
+            <button  class="number" onclick="display(4)">4</button>
+            <button  class="number" onclick="display(5)">5</button>
+            <button  class="number" onclick="display(6)">6</button>
+            <button  class="operator" onclick="setOperator('-')">-</button>
+
+            <button  class="number" onclick="display(1)">1</button>
+            <button  class="number" onclick="display(2)">2</button>
+            <button  class="number" onclick="display(3)">3</button>
+            <button  class="operator" onclick="setOperator('+')">+</button>
+
+            <button  class="number zero" onclick="display(0)">0</button>
+            <button  class="dot" onclick="appendDot()">.</button>
+            <button  class="equal" onclick="calculate()">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>  
+</body>
+</html>
